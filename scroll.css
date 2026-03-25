@@ -6,15 +6,9 @@
 }
 
 body {
-  overflow-x: hidden; 
-  overflow-y: hidden;
-  background-color: #000000;/* 👈 stops sideways scroll */
+  background-color: #000000;
 }
-  section {
-    height: auto !important;
-    min-height: auto !important;
-    padding: 40px 15px;
-  }
+
 h2 {
   color: aqua;
 }
@@ -139,6 +133,10 @@ h1 span {
 }
 
 /* ── SECTIONS ── */
+section {
+  height: 100vh;
+  width: 100%;
+}
 
 #about {
   padding-top: 150px;
@@ -497,14 +495,7 @@ footer button i {
   }
 body {
   overflow-x: hidden; 
-  overflow-y: hidden;
-  background-color: #000000;/* 👈 stops sideways scroll */
-}
-  section {
-    height: auto !important;
-    min-height: auto !important;
-    padding: 40px 15px;
-  }
+  /* overflow-y: hidden;  👈 stops sideways scroll */
 }
   section {
     height: auto !important;
@@ -590,7 +581,8 @@ body {
   letter-spacing: 1px;
   white-space: nowrap;
   text-align: center;
- margin: 120px auto !important;
+   margin:  auto 150px;   /* 🔥 instead of 150px */
+  display: inline-block;
  }
 
   .right {
@@ -871,4 +863,5 @@ body {
   border: none;
   border-radius: 5px;
 }
+
 }
