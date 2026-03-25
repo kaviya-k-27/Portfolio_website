@@ -7,7 +7,8 @@
 
 body {
   overflow-x: hidden; 
-  overflow-y: hidden;  /* 👈 stops sideways scroll */
+  overflow-y: hidden;
+  background-color: #000000;/* 👈 stops sideways scroll */
 }
   section {
     height: auto !important;
@@ -494,8 +495,16 @@ footer button i {
   #main {
     width: 100%;
   }
+body {
   overflow-x: hidden; 
-  overflow-y: hidden;  /* 👈 stops sideways scroll */
+  overflow-y: hidden;
+  background-color: #000000;/* 👈 stops sideways scroll */
+}
+  section {
+    height: auto !important;
+    min-height: auto !important;
+    padding: 40px 15px;
+  }
 }
   section {
     height: auto !important;
